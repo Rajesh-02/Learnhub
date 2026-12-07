@@ -1,4 +1,3 @@
-
 # Dependencies
 node_modules/
 client/node_modules/
@@ -21,3 +20,28 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 .vscode/
+.idea/
+
+# Compiled files
+*.class
+*.py[cod]
+*.jar
+
+# Maven
+target/
+
+# Test reports
+TEST*.xml
+
+# Applications
+*.app
+*.exe
+*.war
+
+# Large media files
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
