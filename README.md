@@ -1,45 +1,115 @@
-**Edit a file, create a new file, and clone from Bitbucket in under 2 minutes**
 
-When you're done, you can delete the content in this README and update the file with details for others getting started with your repository.
+# LearnHub - E-Learning Management System
 
-*We recommend that you open this README in another tab as you perform the tasks below. You can [watch our video](https://youtu.be/0ocf7u76WSo) for a full demo of all the steps in this tutorial. Open the video in a new tab to avoid leaving Bitbucket.*
+LearnHub is a full-stack E-Learning Management System built using the MERN stack. It provides separate dashboards for administrators and students, allowing administrators to manage courses and assessments while students can enroll in courses and take online tests.
 
----
+## Features
 
-## Edit a file
+### Admin
+- Admin authentication and dashboard
+- Create, update, and delete courses
+- Activate and deactivate courses
+- View enrolled students
+- Create and manage tests and questions
+- View student test submissions and results
+- Dashboard with student, course, test, and submission statistics
 
-You’ll start by editing this README file to learn how to edit a file in Bitbucket.
+### Student
+- Student registration and login
+- Browse available courses
+- Enroll in courses
+- View enrolled courses
+- Take timed online assessments
+- Automatic test evaluation
+- View test results and attempt history
 
-1. Click **Source** on the left side.
-2. Click the README.md link from the list of files.
-3. Click the **Edit** button.
-4. Delete the following text: *Delete this line to make a change to the README from Bitbucket.*
-5. After making your change, click **Commit** and then **Commit** again in the dialog. The commit page will open and you’ll see the change you just made.
-6. Go back to the **Source** page.
+## Technology Stack
 
----
+**Frontend**
+- React.js
+- Vite
+- React Router
+- Axios
+- CSS
+- Lucide React
+- Framer Motion
 
-## Create a file
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JSON Web Tokens (JWT)
+- bcryptjs
 
-Next, you’ll add a new file to this repository.
+## Project Structure
 
-1. Click the **New file** button at the top of the **Source** page.
-2. Give the file a filename of **contributors.txt**.
-3. Enter your name in the empty file space.
-4. Click **Commit** and then **Commit** again in the dialog.
-5. Go back to the **Source** page.
+```text
+LearnHub/
+│
+├── client/          # React frontend
+│
+├── server/          # Node.js and Express backend
+│
+└── README.md
+```
 
-Before you move on, go ahead and explore the repository. You've already seen the **Source** page, but check out the **Commits**, **Branches**, and **Settings** pages.
+## Installation and Setup
 
----
+### 1. Clone the repository
 
-## Clone a repository
+```bash
+git clone https://github.com/Rajesh-02/Learnhub.git
+cd Learnhub
+```
 
-Use these steps to clone from SourceTree, our client for using the repository command-line free. Cloning allows you to work on your files locally. If you don't yet have SourceTree, [download and install first](https://www.sourcetreeapp.com/). If you prefer to clone from the command line, see [Clone a repository](https://confluence.atlassian.com/x/4whODQ).
+### 2. Setup Backend
 
-1. You’ll see the clone button under the **Source** heading. Click that button.
-2. Now click **Check out in SourceTree**. You may need to create a SourceTree account or log in.
-3. When you see the **Clone New** dialog in SourceTree, update the destination path and name if you’d like to and then click **Clone**.
-4. Open the directory you just created to see your repository’s files.
+```bash
+cd server
+npm install
+```
 
-Now that you're more familiar with your Bitbucket repository, go ahead and add a new file locally. You can [push your change back to Bitbucket with SourceTree](https://confluence.atlassian.com/x/iqyBMg), or you can [add, commit,](https://confluence.atlassian.com/x/8QhODQ) and [push from the command line](https://confluence.atlassian.com/x/NQ0zDQ).
+Configure your `server/.env` file:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+```
+
+Start the backend:
+
+```bash
+npm run dev
+```
+
+### 3. Setup Frontend
+
+Open another terminal:
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+Open the frontend URL displayed by Vite in your browser.
+
+## Authentication and Security
+
+- JWT-based authentication
+- Password hashing using bcryptjs
+- Role-based access control for Admin and Student
+- Protected API routes
+- Backend-side test evaluation
+- Prevention of duplicate test submissions
+- Access restrictions for course-enrolled students
+
+## Author
+
+**Rajesh Kumar M**
+
+Full Stack Developer
+
+GitHub: [Rajesh-02](https://github.com/Rajesh-02)
