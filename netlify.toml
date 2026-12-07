@@ -1,0 +1,11 @@
+[build]
+  base = "client"
+  command = "npm install && npm run build"
+  publish = "dist"
+
+# Single-page app: send every route (e.g. /login, /admin/dashboard) to index.html
+# so React Router can handle it instead of Netlify returning "Page not found".
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
