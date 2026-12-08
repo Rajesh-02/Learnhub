@@ -1,0 +1,12 @@
+[build]
+  base = "client"
+  # Install the client's dependencies (including dev tools like Vite) before building
+  command = "npm install --include=dev && npm run build"
+  publish = "dist"
+
+# Single-page app: send every route (e.g. /login, /student/courses) to index.html
+# so React Router can handle it instead of Netlify returning "Page not found".
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
